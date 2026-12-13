@@ -40,7 +40,7 @@ body:
     id: headset
     attributes:
       label: Quest headset model
-      placeholder: "Quest 3, Quest 3S, etc."
+      placeholder: "Quest 2, Quest 3, Quest 3S or Quest Pro"
   - type: textarea
     id: steps
     attributes:
