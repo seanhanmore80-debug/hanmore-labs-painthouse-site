@@ -98,6 +98,27 @@ summary:hover,details[open] summary{color:var(--blue)}
 .help-strip h2{font-size:1.38rem;margin-bottom:9px}
 .help-strip a{color:var(--blue);font-weight:650;text-underline-offset:.25em}
 .help-strip a:hover{color:var(--text)}
+.help-strip a+a{display:block;margin-top:10px}
+.quest-launch{background:#103831;border-bottom:1px solid var(--line)}
+.quest-launch a{display:flex;align-items:center;justify-content:center;gap:14px;padding-block:10px;text-decoration:none;font-size:15px;line-height:1.45}
+.quest-launch a:focus-visible{outline-offset:-3px}
+.quest-launch img{width:42px;flex-shrink:0;border-radius:50%}
+.quest-launch strong{color:var(--lime);font-weight:850}
+.launch-link{white-space:nowrap;font-size:14px;font-weight:750;text-decoration:underline;text-underline-offset:4px;margin-left:8px}
+.quest-launch a:hover .launch-link{color:var(--lime)}
+@media(min-width:661px){
+  .quest-launch strong::after{content:"·";margin-inline:12px 8px;color:#abcbbe}
+}
+@media(max-width:660px){
+  .quest-launch a{font-size:14px;gap:10px}
+  .quest-launch strong{display:block}
+  .launch-link{font-size:13px;margin-left:auto}
+}
+@media(max-width:390px){
+  .quest-launch a{font-size:13px;gap:8px}
+  .quest-launch img{width:34px}
+  .launch-link{font-size:12px}
+}
 .footer-row a.brand{font-weight:900}
 .page{padding-block:64px 90px}
 .support-card p{font-size:15px}
